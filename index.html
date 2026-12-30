@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nurjiha — Mechatronics &amp; AI Portfolio // Y2K Design System v2.4</title>
+  <meta
+    name="description"
+    content="Portofolio resmi Nurjiha — Mahasiswa S1 Mekatronika dan Kecerdasan Buatan (MKB) UPI Purwakarta. AI Data Pipeline, 3D CAD Autodesk Fusion, AutoCAD, IoT &amp; Desain Interaksi."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050509'/%3E%3Cpath d='M16 3C17 11.4 20.6 15 29 16C20.6 17 17 20.6 16 29C15 20.6 11.4 17 3 16C11.4 15 15 11.4 16 3Z' fill='%239be8ff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Y2K Deep Space Nebula -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-orb ambient-orb--3"></div>
+  </div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Fixed Top Telemetry Bar -->
+  <header class="top-bar">
+    <div class="top-bar__inner">
+      <a class="brand-mark" href="#hero">
+        <svg class="brand-mark__star" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="starGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="50%" stop-color="#8de2ff" />
+              <stop offset="100%" stop-color="#c39eff" />
+            </linearGradient>
+          </defs>
+          <path d="M16 1C17.2 10.6 21.4 14.8 31 16C21.4 17.2 17.2 21.4 16 31C14.8 21.4 10.6 17.2 1 16C10.6 14.8 14.8 10.6 16 1Z" fill="url(#starGrad)" />
+        </svg>
+        <span class="brand-mark__text">
+          <span class="brand-mark__title">NURJIHA</span>
+          <span class="brand-mark__sub">SYS v2.4 // MKB.UPI</span>
+        </span>
+      </a>
+
+      <nav class="top-nav" id="topNav" aria-label="Navigasi Utama"></nav>
+
+      <div class="top-bar__controls">
+        <div class="lang-switch" role="group" aria-label="Pilih Bahasa">
+          <button type="button" class="lang-switch__btn is-active" data-lang="id">ID</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu Mobile"></nav>
+
+  <!-- Signature Right-Hand Vertical Y2K Index Rail -->
+  <aside class="index-rail" aria-label="Navigasi Seksi">
+    <div class="index-rail__top">
+      <span class="micro-label">INDEX // 01–07</span>
+      <span class="pixel-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+    </div>
+    <ul class="index-rail__list" id="railList"></ul>
+    <div class="index-rail__footer">
+      <div class="barcode-strip" aria-hidden="true"></div>
+      <span class="micro-label">Y2K CHROME OS</span>
+    </div>
+  </aside>
+
+  <main class="page-shell">
+    <!-- ================================================================
+         SECTION 01 — HERO (CHROME TYPOGRAPHY + LIQUID BLOB + OS WINDOW)
+         ================================================================ -->
+    <section id="hero" class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-meta-row">
+            <span class="hero-spec"><strong>PORTFOLIO SYSTEM v2.4</strong> // Y2K AESTHETIC</span>
+            <span class="pixel-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+
+          <div class="chrome-hero-wrap">
+            <h1 class="chrome-title" data-text="NURJIHA">NURJIHA</h1>
+            <span class="chrome-subtitle" id="heroSubtitle">MEKATRONIKA &amp; KECERDASAN BUATAN</span>
+          </div>
+
+          <div class="hero-lead-line" id="heroChips"></div>
+        </div>
+
+        <div class="hero-sculpture">
+          <img
+            class="hero-sculpture__img"
+            src="assets/chrome-blob.webp"
+            alt="3D Liquid Chrome Y2K Sculpture"
+            width="390"
+            height="390"
+          />
+          <span class="lens-flare" style="top: 14%; right: 12%; --flare-color: #9be8ff;" aria-hidden="true">
+            <span class="lens-flare__core"></span>
+          </span>
+          <span class="lens-flare" style="bottom: 18%; left: 10%; width: 30px; height: 30px; animation-delay: -1.8s; --flare-color: #d6b0ff;" aria-hidden="true">
+            <span class="lens-flare__core"></span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Centerpiece: Holographic Foil Slab + Glassmorphic SYSTEM OVERVIEW Window -->
+      <div class="hero-stage">
+        <div class="hero-stage__aside">
+          <svg class="wireframe-globe-mini" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="40" cy="40" r="34" stroke="rgba(194,218,255,0.65)" stroke-width="1" />
+            <ellipse cx="40" cy="40" rx="18" ry="34" stroke="rgba(194,218,255,0.5)" stroke-width="1" />
+            <ellipse cx="40" cy="40" rx="34" ry="14" stroke="rgba(194,218,255,0.45)" stroke-width="1" />
+            <line x1="40" y1="6" x2="40" y2="74" stroke="rgba(194,218,255,0.45)" stroke-width="1" />
+            <line x1="6" y1="40" x2="74" y2="40" stroke="rgba(194,218,255,0.45)" stroke-width="1" />
+          </svg>
+          <div>
+            <p class="hero-stage__caption" id="heroAsideCaption"></p>
+            <div class="barcode-strip" style="margin-top: 10px;" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="holo-stage-box">
+          <div class="holo-prism-plate" aria-hidden="true"></div>
+
+          <svg class="wireframe-backdrop" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="110" cy="110" r="95" stroke="#c8dcff" stroke-width="0.9" />
+            <ellipse cx="110" cy="110" rx="58" ry="95" stroke="#c8dcff" stroke-width="0.9" />
+            <ellipse cx="110" cy="110" rx="24" ry="95" stroke="#c8dcff" stroke-width="0.9" />
+            <ellipse cx="110" cy="110" rx="95" ry="52" stroke="#c8dcff" stroke-width="0.9" />
+            <ellipse cx="110" cy="110" rx="95" ry="22" stroke="#c8dcff" stroke-width="0.9" />
+          </svg>
+
+          <div class="os-window">
+            <div class="os-window__chrome">
+              <div class="os-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="micro-label">NURJIHA_OS // OVERVIEW.SYS</span>
+              <span class="micro-label" aria-hidden="true">⤢</span>
+            </div>
+
+            <div class="os-window__body">
+              <div>
+                <div class="os-profile-row">
+                  <div class="avatar-holo-ring">
+                    <img src="assets/nurjiha-avatar.webp" alt="Nurjiha" width="58" height="58" />
+                  </div>
+                  <div>
+                    <h2 class="os-window__title" id="heroWindowTitle" style="margin-bottom:2px;">RINGKASAN SISTEM</h2>
+                    <span class="micro-label" id="heroGpaLine">IPK 3,61 / 4,00 • SEMESTER 5 • PURWAKARTA</span>
+                  </div>
+                </div>
+                <p class="os-window__summary" id="heroSummary"></p>
+              </div>
+              <div class="os-pill-nav" id="heroPills"></div>
+            </div>
+
+            <div class="os-window__footer">
+              <div class="os-icons-row">
+                <a class="micro-label" href="https://github.com/nurjiha356" target="_blank" rel="noopener noreferrer" style="color:var(--holo-cyan); text-decoration:none;">✦ GITHUB.COM/NURJIHA356 ↗</a>
+              </div>
+              <div class="os-quick-cta">
+                <a class="btn-holo" href="cv/CV_Nurjiha_ID.pdf" download id="heroCtaCv">Unduh CV (PDF)</a>
+                <a class="btn-glass" href="#contact" id="heroCtaPrimary">Hubungi Saya</a>
+                <button type="button" class="btn-glass" id="heroCtaSecondary">Salin Email</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 02 — Y2K INTERACTIVE MODULES (EXE / MP3 DISC / DASHBOARD)
+         ================================================================ -->
+    <section id="modules" class="section-block reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-header__kicker" id="modKicker"></div>
+          <h2 class="section-header__title" id="modTitle"></h2>
+        </div>
+        <span class="section-header__meta" id="modMeta"></span>
+      </div>
+
+      <div class="modules-grid">
+        <!-- Module A: NURJIHA_EXE (Education) -->
+        <article class="glass-card mod-exe">
+          <div class="mod-exe__banner">
+            <div class="mod-exe__top">
+              <span class="mod-exe__tag">NURJIHA_EDU.EXE</span>
+              <span class="mod-exe__year" id="eduPeriod">2024 – Sekarang</span>
+            </div>
+            <svg class="mod-exe__star-art" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="exeStar" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="45%" stop-color="#c9d9ff" />
+                  <stop offset="72%" stop-color="#5d68b8" />
+                  <stop offset="100%" stop-color="#f2c4e8" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M60 6C65 44 76 55 114 60C76 65 65 76 60 114C55 76 44 65 6 60C44 55 55 44 60 6Z"
+                fill="url(#exeStar)"
+                stroke="#ffffff"
+                stroke-opacity="0.7"
+                stroke-width="1.2"
+              />
+            </svg>
+            <span class="micro-label" id="eduTrackTag" style="color: rgba(255,255,255,0.86); position: relative; z-index: 2;">KBK KECERDASAN BUATAN</span>
+          </div>
+
+          <div class="mod-exe__body">
+            <div>
+              <h3 class="mod-exe__uni" id="eduUni"></h3>
+              <p class="mod-exe__degree" id="eduDegree"></p>
+              <div class="edu-gpa-row">
+                <span class="chrome-chip chrome-chip--holo" id="eduGpaChip">IPK: 3,61 / 4,00</span>
+                <span class="mini-tag" id="eduSemChip">Semester 5</span>
+              </div>
+            </div>
+            <div>
+              <span class="micro-label" id="eduCourseLabel" style="display:block; margin-bottom:8px;"></span>
+              <div class="course-tags" id="eduCourses"></div>
+            </div>
+            <div class="edu-highschool" id="eduHighSchool">SMA Cahaya Islam • Lulus 2024</div>
+            <div class="barcode-strip" style="margin-top:auto;" aria-hidden="true"></div>
+          </div>
+        </article>
+
+        <!-- Module B: NURJIHA_VIBES.MP3 (Spinning Holographic Disc Deck) -->
+        <article class="glass-card mod-disc" id="discCard">
+          <div class="mod-disc__head">
+            <div>
+              <div class="mod-disc__title">NURJIHA_VIBES.MP3</div>
+              <div class="micro-label">BITRATE: 320KBPS // FOCUS DECK</div>
+            </div>
+            <span class="micro-label">✦ CD-ROM</span>
+          </div>
+
+          <div class="mod-disc__stage">
+            <img
+              class="holo-disc-img"
+              src="assets/holo-disc.webp"
+              alt="Holographic Y2K CD-ROM"
+              width="178"
+              height="178"
+            />
+          </div>
+
+          <div class="mod-disc__track">
+            <div class="mod-disc__track-name" id="discTrackName"></div>
+            <p class="mod-disc__track-desc" id="discTrackDesc"></p>
+          </div>
+
+          <div class="waveform-bars" aria-hidden="true">
+            <span style="--h:34%; --d:0.0s"></span><span style="--h:68%; --d:0.12s"></span>
+            <span style="--h:48%; --d:0.24s"></span><span style="--h:92%; --d:0.08s"></span>
+            <span style="--h:62%; --d:0.3s"></span><span style="--h:84%; --d:0.18s"></span>
+            <span style="--h:42%; --d:0.05s"></span><span style="--h:76%; --d:0.22s"></span>
+            <span style="--h:96%; --d:0.15s"></span><span style="--h:52%; --d:0.28s"></span>
+            <span style="--h:74%; --d:0.1s"></span><span style="--h:44%; --d:0.2s"></span>
+            <span style="--h:88%; --d:0.06s"></span><span style="--h:58%; --d:0.25s"></span>
+            <span style="--h:38%; --d:0.14s"></span>
+          </div>
+
+          <div class="disc-controls">
+            <button type="button" class="disc-btn" id="discPrevBtn" aria-label="Track sebelumnya">⏮</button>
+            <button type="button" class="disc-btn disc-btn--play" id="discPlayBtn" aria-label="Putar atau jeda">▶</button>
+            <button type="button" class="disc-btn" id="discNextBtn" aria-label="Track berikutnya">⏭</button>
+          </div>
+        </article>
+
+        <!-- Module C: SYS_DASHBOARD (Futuristic Telemetry Interface) -->
+        <article class="glass-card mod-dash">
+          <div class="mod-dash__top">
+            <div>
+              <div class="mod-disc__title" id="dashTitle">SYS_DASHBOARD</div>
+              <div class="micro-label" id="dashStatus">STATUS // VERIFIED</div>
+            </div>
+            <span class="micro-label">LIVE FEED</span>
+          </div>
+
+          <div class="mod-dash__tabs" id="dashTabs"></div>
+
+          <div class="dash-readout">
+            <div class="dash-readout__row">
+              <div class="dash-readout__big" id="dashBig">84.27%</div>
+              <span class="micro-label">✦ TELEMETRY</span>
+            </div>
+            <div class="dash-readout__label" id="dashLabel"></div>
+            <p class="dash-readout__desc" id="dashDesc"></p>
+          </div>
+
+          <div>
+            <div class="micro-label" style="margin-bottom: 6px;">SPECTRUM INTENSITY // DATA STREAM</div>
+            <div class="dash-spectrum" aria-hidden="true">
+              <div class="dash-spectrum__fill"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 03 — PROJECT ARCHIVE (7 PROJECTS)
+         ================================================================ -->
+    <section id="projects" class="section-block reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-header__kicker" id="projKicker"></div>
+          <h2 class="section-header__title" id="projTitle"></h2>
+        </div>
+        <span class="section-header__meta" id="projMeta"></span>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter Proyek"></div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 04 — TEACHING & ORGANIZATIONAL EXPERIENCE
+         ================================================================ -->
+    <section id="experience" class="section-block reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-header__kicker" id="expKicker"></div>
+          <h2 class="section-header__title" id="expTitle"></h2>
+        </div>
+        <span class="section-header__meta" id="expMeta"></span>
+      </div>
+
+      <div class="exp-grid" id="expGrid"></div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 05 — HONORS, SCHOLARSHIPS & CERTIFICATIONS
+         ================================================================ -->
+    <section id="credentials" class="section-block reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-header__kicker" id="credKicker"></div>
+          <h2 class="section-header__title" id="credTitle"></h2>
+        </div>
+        <span class="section-header__meta" id="credMeta"></span>
+      </div>
+
+      <div class="honors-grid" id="honorsGrid"></div>
+      <div class="certs-grid" id="certsGrid"></div>
+      <p class="cert-note" id="certNote"></p>
+    </section>
+
+    <!-- ================================================================
+         SECTION 06 — SKILLS, PIXEL GRAPHICS & LANGUAGE SPECTRUM
+         ================================================================ -->
+    <section id="skills" class="section-block reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-header__kicker" id="skillsKicker"></div>
+          <h2 class="section-header__title" id="skillsTitle"></h2>
+        </div>
+        <span class="section-header__meta" id="skillsMeta"></span>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid"></div>
+
+      <!-- Gradient Studies & Language Spectrum Strip -->
+      <div class="glass-card gradient-study-bar">
+        <div>
+          <div class="micro-label" id="studyLabel" style="margin-bottom: 10px;"></div>
+          <div class="holo-orbs" aria-hidden="true">
+            <span class="holo-orb-swatch" style="background: radial-gradient(circle at 30% 30%, #eef9ff, #77b7ff 48%, #4d45b8);"></span>
+            <span class="holo-orb-swatch" style="background: radial-gradient(circle at 30% 30%, #ffffff, #d9b6ff 48%, #6750b8);"></span>
+            <span class="holo-orb-swatch" style="background: radial-gradient(circle at 30% 30%, #fff0fa, #a6dbff 50%, #5b69cc);"></span>
+            <span class="holo-orb-swatch" style="background: radial-gradient(circle at 30% 30%, #ffe6c8, #f2b7df 52%, #7660c4);"></span>
+            <span class="holo-orb-swatch" style="background: radial-gradient(circle at 30% 30%, #ffffff, #88f0ff 48%, #4254ba);"></span>
+          </div>
+        </div>
+        <div class="lang-bars" id="langBars"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 07 — CONTACT TERMINAL & FOOTER
+         ================================================================ -->
+    <section id="contact" class="section-block reveal">
+      <div class="section-header">
+        <div>
+          <div class="section-header__kicker" id="contactKicker"></div>
+          <h2 class="section-header__title" id="contactTitle"></h2>
+        </div>
+        <span class="section-header__meta">SIGNAL // DIRECT CHANNEL</span>
+      </div>
+
+      <div class="glass-card contact-window">
+        <div class="contact-grid">
+          <div>
+            <h3 class="contact-headline" id="contactHeadline"></h3>
+            <p class="contact-sub" id="contactSub"></p>
+            <div class="contact-actions">
+              <a class="btn-holo" href="mailto:nurjiha0305@gmail.com" id="contactBtnEmail">Kirim Email</a>
+              <a class="btn-glass" href="cv/CV_Nurjiha_ID.pdf" download id="contactBtnCvId">CV PDF (ID)</a>
+              <a class="btn-glass" href="cv/CV_Nurjiha_EN.pdf" download id="contactBtnCvEn">CV PDF (EN)</a>
+              <button type="button" class="btn-glass" id="contactBtnCopy">Salin Alamat Email</button>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <a class="contact-link-row" href="https://github.com/nurjiha356" target="_blank" rel="noopener noreferrer">
+              <div>
+                <div class="contact-link-row__meta" id="cGithubLabel">GitHub</div>
+                <div class="contact-link-row__val">github.com/nurjiha356</div>
+              </div>
+              <span>↗</span>
+            </a>
+            <a class="contact-link-row" href="mailto:nurjiha0305@gmail.com">
+              <div>
+                <div class="contact-link-row__meta" id="cEmailLabel">Email</div>
+                <div class="contact-link-row__val">nurjiha0305@gmail.com</div>
+              </div>
+              <span>↗</span>
+            </a>
+            <a class="contact-link-row" href="https://www.linkedin.com/in/nurjiha-hendri" target="_blank" rel="noopener noreferrer">
+              <div>
+                <div class="contact-link-row__meta" id="cLinkedinLabel">LinkedIn</div>
+                <div class="contact-link-row__val">linkedin.com/in/nurjiha-hendri</div>
+              </div>
+              <span>↗</span>
+            </a>
+            <a class="contact-link-row" href="https://wa.me/6283162644914" target="_blank" rel="noopener noreferrer">
+              <div>
+                <div class="contact-link-row__meta" id="cPhoneLabel">WhatsApp / Telepon</div>
+                <div class="contact-link-row__val">(+62) 831-6264-4914</div>
+              </div>
+              <span>↗</span>
+            </a>
+            <div class="contact-link-row" style="cursor: default;">
+              <div>
+                <div class="contact-link-row__meta" id="cLocLabel">Lokasi</div>
+                <div class="contact-link-row__val" id="cLocVal">Purwakarta, Jawa Barat, Indonesia</div>
+              </div>
+              <span>✦</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span id="footerLeft"></span>
+        <span id="footerMid"></span>
+        <span id="footerRight"></span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <div class="os-window__chrome" style="margin-bottom: 14px;">
+        <div class="os-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="micro-label" id="modalCat"></span>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close">✕</button>
+      </div>
+      <h3 class="project-card__title" id="modalTitle" style="font-size: 1.35rem;"></h3>
+      <p class="project-card__role" id="modalRole"></p>
+      <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:16px;">
+        <div class="chrome-chip chrome-chip--holo" id="modalMetric"></div>
+        <a class="repo-pill-link" id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" style="display:none;">GitHub Repo ↗</a>
+      </div>
+      <ul class="project-card__bullets" id="modalBullets" style="margin-bottom: 18px;"></ul>
+      <div class="course-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
