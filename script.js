@@ -1245,8 +1245,235 @@ function renderAll() {
   $('#footerMid').textContent = d.contact.footerMid;
   $('#footerRight').textContent = d.contact.footerRight;
 
+  renderGallery();
   bindCardSpotlight();
   bindScrollSpy();
+}
+
+/* Real Project & Campus Photography Archive */
+const PROJECT_MEDIA = {
+  'fire-robot': [
+    {
+      src: 'assets/gallery/robot-unit.webp',
+      pos: 'center 52%',
+      idCap: 'Unit Prototipe Robot Line Follower Pemadam Api',
+      enCap: 'Fire-Fighting Line-Follower Robot Prototype Unit'
+    },
+    {
+      src: 'assets/gallery/robot-team.webp',
+      pos: 'center 58%',
+      idCap: 'Tim 5 Orang Robot Line Follower Pemadam Api — UPI Purwakarta',
+      enCap: '5-Member Fire-Fighting Robot Team — UPI Purwakarta'
+    }
+  ],
+  'chili-iot': [
+    {
+      src: 'assets/gallery/chili-device.webp',
+      pos: 'center 52%',
+      idCap: 'Perangkat Smart Chili Farming (Arduino, LCD & Sensor Tanah)',
+      enCap: 'Smart Chili Farming Device (Arduino, LCD & Soil Sensor)'
+    },
+    {
+      src: 'assets/gallery/chili-team.webp',
+      pos: 'center 68%',
+      idCap: 'Dokumentasi Tim Smart Chili Farming',
+      enCap: 'Smart Chili Farming Team Documentation'
+    }
+  ],
+  aquaflow: [
+    {
+      src: 'assets/gallery/aquaflow.webp',
+      pos: 'center 16%',
+      idCap: 'Kabar AquaFlow — Tim & Prototipe Deteksi Sumbatan IoT–ML',
+      enCap: 'AquaFlow — IoT–ML Drainage Blockage Team & Prototype'
+    }
+  ],
+  mindheal: [
+    {
+      src: 'assets/gallery/mindheal.webp',
+      pos: 'center 66%',
+      idCap: 'Tim Konsep Produk & Desain Lo-Fi MindHeal',
+      enCap: 'MindHeal Product Concept & Lo-Fi Design Team'
+    }
+  ]
+};
+
+const GALLERY_META = {
+  id: {
+    kicker: '// VISUAL ARCHIVE • 10 DOKUMENTASI',
+    title: 'DOKUMENTASI PROYEK & KEGIATAN KAMPUS',
+    photoLabel: 'FOTO',
+    filters: [
+      { key: 'all', label: 'SEMUA (10)' },
+      { key: 'project', label: 'PROYEK (6)' },
+      { key: 'campus', label: 'ORGANISASI & KAMPUS (4)' }
+    ]
+  },
+  en: {
+    kicker: '// VISUAL ARCHIVE • 10 PHOTOS',
+    title: 'PROJECT & CAMPUS DOCUMENTATION',
+    photoLabel: 'PHOTOS',
+    filters: [
+      { key: 'all', label: 'ALL (10)' },
+      { key: 'project', label: 'PROJECTS (6)' },
+      { key: 'campus', label: 'CAMPUS & ORG (4)' }
+    ]
+  }
+};
+
+const GALLERY_ITEMS = [
+  {
+    src: 'assets/gallery/robot-unit.webp',
+    pos: 'center 52%',
+    cat: 'project',
+    idTag: 'ROBOT LINE FOLLOWER',
+    enTag: 'FIRE-FIGHTING ROBOT',
+    idCap: 'Prototipe Robot Line Follower Pemadam Api',
+    enCap: 'Fire-Fighting Line-Follower Robot Prototype'
+  },
+  {
+    src: 'assets/gallery/robot-team.webp',
+    pos: 'center 58%',
+    cat: 'project',
+    idTag: 'ROBOT LINE FOLLOWER',
+    enTag: 'FIRE-FIGHTING ROBOT',
+    idCap: 'Tim 5 Orang Robot Pemadam Api — UPI',
+    enCap: '5-Member Robotics Team — UPI Purwakarta'
+  },
+  {
+    src: 'assets/gallery/algorithmia.webp',
+    pos: 'center 68%',
+    cat: 'campus',
+    idTag: 'KEPANITIAAN',
+    enTag: 'COMMITTEE',
+    idCap: 'Kepanitiaan Algorithmia Fest 2.0',
+    enCap: 'Algorithmia Fest 2.0 Committee'
+  },
+  {
+    src: 'assets/gallery/chili-device.webp',
+    pos: 'center 52%',
+    cat: 'project',
+    idTag: 'SMART CHILI FARMING',
+    enTag: 'SMART CHILI FARMING',
+    idCap: 'Perangkat Smart Chili Farming (Sensor & LCD)',
+    enCap: 'Smart Chili Farming Prototype (Sensor & LCD)'
+  },
+  {
+    src: 'assets/gallery/pospek.webp',
+    pos: 'center center',
+    cat: 'campus',
+    wide: true,
+    idTag: 'KEPANITIAAN BEM UPI',
+    enTag: 'BEM UPI COMMITTEE',
+    idCap: 'Tim Panitia POSPEK — BEM UPI Purwakarta',
+    enCap: 'POSPEK Orientation Committee — BEM UPI Purwakarta'
+  },
+  {
+    src: 'assets/gallery/chili-team.webp',
+    pos: 'center 68%',
+    cat: 'project',
+    idTag: 'SMART CHILI FARMING',
+    enTag: 'SMART CHILI FARMING',
+    idCap: 'Tim Sistem Pemantauan Tanaman Cabai',
+    enCap: 'Chili-Plant Soil Moisture Monitoring Team'
+  },
+  {
+    src: 'assets/gallery/aquaflow.webp',
+    pos: 'center 16%',
+    cat: 'project',
+    idTag: 'AQUAFLOW IOT–ML',
+    enTag: 'AQUAFLOW IOT–ML',
+    idCap: 'Kabar AquaFlow — Photobooth & Prototipe',
+    enCap: 'AquaFlow — Team Photobooth & Prototype'
+  },
+  {
+    src: 'assets/gallery/mindheal.webp',
+    pos: 'center 66%',
+    cat: 'project',
+    idTag: 'MINDHEAL UI/UX',
+    enTag: 'MINDHEAL UI/UX',
+    idCap: 'Sesi Diskusi Tim Prototipe MindHeal',
+    enCap: 'MindHeal Prototype Team Workshop'
+  },
+  {
+    src: 'assets/gallery/deltavia-strip.webp',
+    pos: 'center 22%',
+    cat: 'campus',
+    idTag: 'HIMATRONIKA-AI',
+    enTag: 'HIMATRONIKA-AI',
+    idCap: 'Photobooth Deltavia — MKB UPI Angk. 2024',
+    enCap: 'Deltavia Photobooth — MKB UPI Class of 2024'
+  },
+  {
+    src: 'assets/gallery/deltavia-upi.webp',
+    pos: 'center 42%',
+    cat: 'campus',
+    wide: true,
+    idTag: 'MKB UPI PURWAKARTA',
+    enTag: 'MKB UPI PURWAKARTA',
+    idCap: 'Kebersamaan Mahasiswi MKB UPI (Deltavia 2024)',
+    enCap: 'Mechatronics & AI Cohort — UPI Purwakarta'
+  }
+];
+
+state.galleryFilter = 'all';
+state.lightboxList = [];
+state.lightboxIdx = 0;
+
+function renderGallery() {
+  const meta = GALLERY_META[state.lang];
+  const kEl = $('#galleryKicker');
+  if (!kEl) return;
+  kEl.textContent = meta.kicker;
+  $('#galleryTitle').textContent = meta.title;
+  $('#galleryFilterBar').innerHTML = meta.filters
+    .map(
+      (f) =>
+        `<button type="button" class="filter-pill ${state.galleryFilter === f.key ? 'is-active' : ''}" data-gfilter="${f.key}">${f.label}</button>`
+    )
+    .join('');
+
+  $('#galleryGrid').innerHTML = GALLERY_ITEMS.map((item, idx) => {
+    const hidden = state.galleryFilter !== 'all' && item.cat !== state.galleryFilter;
+    const tag = state.lang === 'id' ? item.idTag : item.enTag;
+    const cap = state.lang === 'id' ? item.idCap : item.enCap;
+    return `
+      <button type="button" class="gallery-card ${item.wide && state.galleryFilter === 'all' ? 'gallery-card--wide' : ''} ${hidden ? 'is-hidden' : ''}" data-gidx="${idx}" aria-label="${cap}">
+        <img src="${item.src}" alt="${cap}" style="object-position:${item.pos};" />
+        <span class="gallery-card__overlay">
+          <span class="gallery-card__tag">${tag}</span>
+          <span class="gallery-card__cap">${cap}</span>
+        </span>
+      </button>`;
+  }).join('');
+}
+
+function openLightbox(list, startIdx) {
+  state.lightboxList = list;
+  state.lightboxIdx = startIdx;
+  updateLightboxView();
+  $('#lightboxModal').classList.add('is-open');
+  document.body.style.overflow = 'hidden';
+}
+
+function updateLightboxView() {
+  const list = state.lightboxList;
+  if (!list.length) return;
+  const idx = ((state.lightboxIdx % list.length) + list.length) % list.length;
+  state.lightboxIdx = idx;
+  const cur = list[idx];
+  $('#lightboxImg').src = cur.src;
+  $('#lightboxImg').alt = cur.cap;
+  $('#lightboxTag').textContent = cur.tag;
+  $('#lightboxCap').textContent = cur.cap;
+  $('#lightboxCounter').textContent = `${String(idx + 1).padStart(2, '0')} / ${String(list.length).padStart(2, '0')}`;
+}
+
+function closeLightbox() {
+  $('#lightboxModal').classList.remove('is-open');
+  if (!$('#projectModal').classList.contains('is-open')) {
+    document.body.style.overflow = '';
+  }
 }
 
 function renderDiscTrack() {
@@ -1276,11 +1503,19 @@ function renderDash() {
 
 function renderProjects() {
   const p = PORTFOLIO_DATA[state.lang].projects;
+  const photoWord = state.lang === 'id' ? 'FOTO' : 'PHOTO';
   const knotSrc = window.__KNOT_IMG_SRC__ || 'assets/chrome-knot.webp';
   $('#projectsGrid').innerHTML = p.items
     .map((item) => {
       const hidden = state.filter !== 'all' && item.category !== state.filter;
       const featuredClass = item.featured && state.filter === 'all' ? 'project-card--featured' : '';
+      const mediaList = PROJECT_MEDIA[item.id];
+      const mediaBlock = mediaList
+        ? `<div class="project-card__media">
+            <img src="${mediaList[0].src}" alt="${state.lang === 'id' ? mediaList[0].idCap : mediaList[0].enCap}" style="object-position:${mediaList[0].pos};" />
+            <span class="project-card__media-badge">${mediaList.length} ${photoWord}</span>
+          </div>`
+        : '';
       const sideVisual =
         item.featured && state.filter === 'all'
           ? `<div class="project-card__metric-box">
@@ -1295,6 +1530,7 @@ function renderProjects() {
       return `
         <article class="glass-card project-card ${featuredClass} ${hidden ? 'is-hidden' : ''}" data-project="${item.id}" tabindex="0" role="button" aria-label="${item.title}">
           <div>
+            ${mediaBlock}
             <div class="project-card__top">
               <span class="project-card__cat">${item.catLabel}</span>
               <span class="project-card__year">${item.year}</span>
@@ -1339,6 +1575,24 @@ function openProjectModal(projectId) {
     repoEl.style.display = 'inline-flex';
   } else {
     repoEl.style.display = 'none';
+  }
+
+  const photosEl = $('#modalPhotos');
+  const mediaList = PROJECT_MEDIA[projectId];
+  if (photosEl && mediaList && mediaList.length) {
+    photosEl.style.display = 'grid';
+    photosEl.dataset.pid = projectId;
+    photosEl.innerHTML = mediaList
+      .map((m, i) => {
+        const cap = state.lang === 'id' ? m.idCap : m.enCap;
+        return `<button type="button" class="modal-photo-btn" data-mpidx="${i}" aria-label="${cap}">
+          <img src="${m.src}" alt="${cap}" style="object-position:${m.pos};" />
+        </button>`;
+      })
+      .join('');
+  } else if (photosEl) {
+    photosEl.style.display = 'none';
+    photosEl.innerHTML = '';
   }
 
   $('#modalBullets').innerHTML = item.bullets.map((b) => `<li>${b}</li>`).join('');
@@ -1493,6 +1747,46 @@ document.addEventListener('DOMContentLoaded', () => {
     renderProjects();
   });
 
+  $('#galleryFilterBar').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-gfilter]');
+    if (!btn) return;
+    state.galleryFilter = btn.dataset.gfilter;
+    renderGallery();
+  });
+
+  $('#galleryGrid').addEventListener('click', (e) => {
+    const card = e.target.closest('[data-gidx]');
+    if (!card) return;
+    const clickedIdx = Number(card.dataset.gidx);
+    const visibleItems = GALLERY_ITEMS.map((it, idx) => ({ it, idx })).filter(
+      ({ it }) => state.galleryFilter === 'all' || it.cat === state.galleryFilter
+    );
+    const mapped = visibleItems.map(({ it }) => ({
+      src: it.src,
+      tag: state.lang === 'id' ? it.idTag : it.enTag,
+      cap: state.lang === 'id' ? it.idCap : it.enCap
+    }));
+    const startAt = Math.max(
+      0,
+      visibleItems.findIndex((x) => x.idx === clickedIdx)
+    );
+    openLightbox(mapped, startAt);
+  });
+
+  $('#modalPhotos').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-mpidx]');
+    if (!btn) return;
+    const pid = $('#modalPhotos').dataset.pid;
+    const mediaList = PROJECT_MEDIA[pid] || [];
+    const proj = PORTFOLIO_DATA[state.lang].projects.items.find((x) => x.id === pid);
+    const mapped = mediaList.map((m) => ({
+      src: m.src,
+      tag: proj ? proj.catLabel : 'PROJECT',
+      cap: state.lang === 'id' ? m.idCap : m.enCap
+    }));
+    openLightbox(mapped, Number(btn.dataset.mpidx));
+  });
+
   $('#projectsGrid').addEventListener('click', (e) => {
     const card = e.target.closest('[data-project]');
     if (!card) return;
@@ -1512,7 +1806,32 @@ document.addEventListener('DOMContentLoaded', () => {
   $('#projectModal').addEventListener('click', (e) => {
     if (e.target.id === 'projectModal') closeProjectModal();
   });
+
+  $('#lightboxCloseBtn').addEventListener('click', closeLightbox);
+  $('#lightboxPrevBtn').addEventListener('click', () => {
+    state.lightboxIdx -= 1;
+    updateLightboxView();
+  });
+  $('#lightboxNextBtn').addEventListener('click', () => {
+    state.lightboxIdx += 1;
+    updateLightboxView();
+  });
+  $('#lightboxModal').addEventListener('click', (e) => {
+    if (e.target.id === 'lightboxModal') closeLightbox();
+  });
+
   document.addEventListener('keydown', (e) => {
+    if ($('#lightboxModal').classList.contains('is-open')) {
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') {
+        state.lightboxIdx -= 1;
+        updateLightboxView();
+      } else if (e.key === 'ArrowRight') {
+        state.lightboxIdx += 1;
+        updateLightboxView();
+      }
+      return;
+    }
     if (e.key === 'Escape') closeProjectModal();
   });
 

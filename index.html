@@ -316,7 +316,7 @@
     </section>
 
     <!-- ================================================================
-         SECTION 04 — TEACHING & ORGANIZATIONAL EXPERIENCE
+         SECTION 04 — TEACHING & ORGANIZATIONAL EXPERIENCE + PHOTO GALLERY
          ================================================================ -->
     <section id="experience" class="section-block reveal">
       <div class="section-header">
@@ -328,6 +328,18 @@
       </div>
 
       <div class="exp-grid" id="expGrid"></div>
+
+      <!-- Visual Documentation Archive (10 Real Project & Campus Photos) -->
+      <div class="gallery-subsection" id="gallery">
+        <div class="gallery-head">
+          <div>
+            <div class="micro-label" id="galleryKicker">// VISUAL ARCHIVE</div>
+            <h3 class="gallery-title" id="galleryTitle">DOKUMENTASI PROYEK &amp; KEGIATAN</h3>
+          </div>
+          <div class="filter-bar" id="galleryFilterBar" style="margin-bottom:0;" role="tablist" aria-label="Filter Galeri"></div>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
     </section>
 
     <!-- ================================================================
@@ -464,8 +476,33 @@
         <div class="chrome-chip chrome-chip--holo" id="modalMetric"></div>
         <a class="repo-pill-link" id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" style="display:none;">GitHub Repo ↗</a>
       </div>
+      <div class="modal-photos" id="modalPhotos" style="display:none;"></div>
       <ul class="project-card__bullets" id="modalBullets" style="margin-bottom: 18px;"></ul>
       <div class="course-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Viewer -->
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Pratinjau Foto">
+    <div class="lightbox-frame">
+      <div class="os-window__chrome" style="margin-bottom: 0;">
+        <div class="os-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="micro-label" id="lightboxCounter">01 / 10</span>
+        <button type="button" class="modal-close" id="lightboxCloseBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-nav">
+        <div class="lightbox-caption">
+          <small id="lightboxTag"></small>
+          <span id="lightboxCap"></span>
+        </div>
+        <div style="display:inline-flex; gap:8px; flex-shrink:0;">
+          <button type="button" class="disc-btn" id="lightboxPrevBtn" aria-label="Foto sebelumnya">‹</button>
+          <button type="button" class="disc-btn" id="lightboxNextBtn" aria-label="Foto berikutnya">›</button>
+        </div>
+      </div>
     </div>
   </div>
 
