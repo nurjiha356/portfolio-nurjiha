@@ -301,7 +301,7 @@ const PORTFOLIO_DATA = {
           period: 'Agu 2026 – Sekarang',
           title: 'Guru Privat Akademik',
           org: 'ZoA Private / Independen • Purwakarta',
-          desc: 'Mengajar Matematika, Bahasa Inggris, dan Kimia Kelas 10 (Kurikulum Merdeka) bagi total 9–10 siswa SD–SMA (5–6 aktif saat ini, mayoritas SMP–SMA) dengan alur penjelasan yang disesuaikan kecepatan belajar tiap siswa.'
+          desc: 'Mengajar Matematika, Bahasa Inggris, dan Kimia bagi total 9–10 siswa SD–SMA (5–6 aktif saat ini, mayoritas SMP–SMA) dengan alur penjelasan yang disesuaikan kecepatan belajar tiap siswa.'
         },
         {
           num: '02',
@@ -759,7 +759,7 @@ const PORTFOLIO_DATA = {
           period: 'Aug 2026 – Present',
           title: 'Private Academic Tutor',
           org: 'ZoA Private / Independent • Purwakarta',
-          desc: 'Tutored 9–10 elementary to high school students (5–6 currently active, mostly junior & senior high) in Mathematics, English, and Grade 10 Chemistry (Kurikulum Merdeka), tailored to each student’s learning pace.'
+          desc: 'Tutored 9–10 elementary to high school students (5–6 currently active, mostly junior & senior high) in Mathematics, English, and Chemistry, tailored to each student’s learning pace.'
         },
         {
           num: '02',
@@ -1061,7 +1061,7 @@ function renderAll() {
         <a class="index-rail__link ${idx === 0 ? 'is-active' : ''}" href="#${item.id}" data-rail="${item.id}">
           <span class="index-rail__num-row">
             <span class="index-rail__num">${item.num}</span>
-            <span class="index-rail__star">✦</span>
+            <span class="index-rail__star">●</span>
           </span>
           <span class="index-rail__name">${item.label}</span>
         </a>
@@ -1160,7 +1160,7 @@ function renderAll() {
     .map(
       (h) => `
       <article class="glass-card honor-card">
-        <span class="honor-card__badge">✦ ${h.badge}</span>
+        <span class="honor-card__badge">// ${h.badge}</span>
         <h3 class="honor-card__title">${h.title}</h3>
         <p class="honor-card__sub">${h.sub}</p>
       </article>`
@@ -1182,7 +1182,7 @@ function renderAll() {
           ${
             c.verifyUrl
               ? `<a class="cert-verify" href="${c.verifyUrl}" target="_blank" rel="noopener noreferrer">${c.verifyLabel}</a>`
-              : `<span>✦</span>`
+              : `<span>//</span>`
           }
         </div>
       </article>`

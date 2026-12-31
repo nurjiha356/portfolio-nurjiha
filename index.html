@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050509'/%3E%3Cpath d='M16 3C17 11.4 20.6 15 29 16C20.6 17 17 20.6 16 29C15 20.6 11.4 17 3 16C11.4 15 15 11.4 16 3Z' fill='%239be8ff'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050509'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%239be8ff' stroke-width='2'/%3E%3Cellipse cx='16' cy='16' rx='13' ry='5' transform='rotate(-25 16 16)' fill='none' stroke='%23c39eff' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23ffffff'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -32,13 +32,15 @@
       <a class="brand-mark" href="#hero">
         <svg class="brand-mark__star" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
-            <linearGradient id="starGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+            <linearGradient id="orbGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stop-color="#ffffff" />
               <stop offset="50%" stop-color="#8de2ff" />
               <stop offset="100%" stop-color="#c39eff" />
             </linearGradient>
           </defs>
-          <path d="M16 1C17.2 10.6 21.4 14.8 31 16C21.4 17.2 17.2 21.4 16 31C14.8 21.4 10.6 17.2 1 16C10.6 14.8 14.8 10.6 16 1Z" fill="url(#starGrad)" />
+          <circle cx="16" cy="16" r="10" stroke="url(#orbGrad)" stroke-width="1.8" />
+          <ellipse cx="16" cy="16" rx="14" ry="5.5" transform="rotate(-24 16 16)" stroke="url(#orbGrad)" stroke-width="1.4" />
+          <circle cx="16" cy="16" r="2.8" fill="#ffffff" />
         </svg>
         <span class="brand-mark__text">
           <span class="brand-mark__title">NURJIHA</span>
@@ -101,12 +103,6 @@
             width="390"
             height="390"
           />
-          <span class="lens-flare" style="top: 14%; right: 12%; --flare-color: #9be8ff;" aria-hidden="true">
-            <span class="lens-flare__core"></span>
-          </span>
-          <span class="lens-flare" style="bottom: 18%; left: 10%; width: 30px; height: 30px; animation-delay: -1.8s; --flare-color: #d6b0ff;" aria-hidden="true">
-            <span class="lens-flare__core"></span>
-          </span>
         </div>
       </div>
 
@@ -162,7 +158,7 @@
 
             <div class="os-window__footer">
               <div class="os-icons-row">
-                <a class="micro-label" href="https://github.com/nurjiha356" target="_blank" rel="noopener noreferrer" style="color:var(--holo-cyan); text-decoration:none;">✦ GITHUB.COM/NURJIHA356 ↗</a>
+                <a class="micro-label" href="https://github.com/nurjiha356" target="_blank" rel="noopener noreferrer" style="color:var(--holo-cyan); text-decoration:none;">// GITHUB.COM/NURJIHA356 ↗</a>
               </div>
               <div class="os-quick-cta">
                 <a class="btn-holo" href="cv/CV_Nurjiha_ID.pdf" download id="heroCtaCv">Unduh CV (PDF)</a>
@@ -197,20 +193,16 @@
             </div>
             <svg class="mod-exe__star-art" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <defs>
-                <linearGradient id="exeStar" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                <linearGradient id="exeGlobe" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
                   <stop offset="0%" stop-color="#ffffff" />
-                  <stop offset="45%" stop-color="#c9d9ff" />
-                  <stop offset="72%" stop-color="#5d68b8" />
+                  <stop offset="50%" stop-color="#b8e4ff" />
                   <stop offset="100%" stop-color="#f2c4e8" />
                 </linearGradient>
               </defs>
-              <path
-                d="M60 6C65 44 76 55 114 60C76 65 65 76 60 114C55 76 44 65 6 60C44 55 55 44 60 6Z"
-                fill="url(#exeStar)"
-                stroke="#ffffff"
-                stroke-opacity="0.7"
-                stroke-width="1.2"
-              />
+              <circle cx="60" cy="60" r="44" stroke="url(#exeGlobe)" stroke-width="1.6" stroke-opacity="0.9" />
+              <ellipse cx="60" cy="60" rx="24" ry="44" stroke="url(#exeGlobe)" stroke-width="1.2" stroke-opacity="0.72" />
+              <ellipse cx="60" cy="60" rx="44" ry="18" stroke="url(#exeGlobe)" stroke-width="1.2" stroke-opacity="0.72" />
+              <ellipse cx="60" cy="60" rx="52" ry="16" transform="rotate(-24 60 60)" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.82" />
             </svg>
             <span class="micro-label" id="eduTrackTag" style="color: rgba(255,255,255,0.86); position: relative; z-index: 2;">KBK KECERDASAN BUATAN</span>
           </div>
@@ -240,7 +232,7 @@
               <div class="mod-disc__title">NURJIHA_VIBES.MP3</div>
               <div class="micro-label">BITRATE: 320KBPS // FOCUS DECK</div>
             </div>
-            <span class="micro-label">✦ CD-ROM</span>
+            <span class="micro-label">// CD-ROM</span>
           </div>
 
           <div class="mod-disc__stage">
@@ -291,7 +283,7 @@
           <div class="dash-readout">
             <div class="dash-readout__row">
               <div class="dash-readout__big" id="dashBig">84.27%</div>
-              <span class="micro-label">✦ TELEMETRY</span>
+              <span class="micro-label">// TELEMETRY</span>
             </div>
             <div class="dash-readout__label" id="dashLabel"></div>
             <p class="dash-readout__desc" id="dashDesc"></p>
@@ -432,10 +424,10 @@
               </div>
               <span>↗</span>
             </a>
-            <a class="contact-link-row" href="https://wa.me/6283162644914" target="_blank" rel="noopener noreferrer">
+            <a class="contact-link-row" href="https://wa.me/6282239102027" target="_blank" rel="noopener noreferrer">
               <div>
                 <div class="contact-link-row__meta" id="cPhoneLabel">WhatsApp / Telepon</div>
-                <div class="contact-link-row__val">(+62) 831-6264-4914</div>
+                <div class="contact-link-row__val">(+62) 822-3910-2027</div>
               </div>
               <span>↗</span>
             </a>
@@ -444,7 +436,7 @@
                 <div class="contact-link-row__meta" id="cLocLabel">Lokasi</div>
                 <div class="contact-link-row__val" id="cLocVal">Purwakarta, Jawa Barat, Indonesia</div>
               </div>
-              <span>✦</span>
+              <span>●</span>
             </div>
           </div>
         </div>

@@ -1536,11 +1536,11 @@ body {
 }
 
 .project-card__bullets li::before {
-  content: '✦';
+  content: '▸';
   position: absolute;
   left: 0;
   top: 0;
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   color: var(--holo-cyan);
 }
 
