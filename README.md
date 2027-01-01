@@ -1,17 +1,21 @@
-# Nurjiha — Y2K Chrome & Holographic Portfolio
+# Nurjiha — Mechatronics, AI & Data Portfolio
 
-Website portofolio bilingual (**Indonesia / English**) untuk **Nurjiha** (S1 Mekatronika & Kecerdasan Buatan, UPI Kampus Purwakarta).
+Interactive web portfolio hosted on GitHub Pages featuring selected projects in Artificial Intelligence, Computer Vision, Data Analysis, IoT, and Mechatronics.
 
-## Struktur Folder
-- `index.html` — Struktur halaman utama
-- `styles.css` — Sistem desain Y2K Chrome, Holographic Gradients & Glassmorphism
-- `script.js` — Data CV bilingual (ID/EN), filter 11 proyek, modal detail, CD deck interaktif & dashboard metrik
-- `assets/` — Aset visual 3D transparan (`chrome-blob.webp`, `holo-disc.webp`, `chrome-knot.webp`) & foto profil (`nurjiha-avatar.webp`)
-- `cv/` — File unduhan resmi `CV_Nurjiha_ID.pdf` dan `CV_Nurjiha_EN.pdf`
+🔗 **Live Website:** [https://nurjiha356.github.io/portfolio-nurjiha/](https://nurjiha356.github.io/portfolio-nurjiha/)  
+📄 **PDF Portfolio:** Available for direct download on the website above.
 
-## Cara Publish Gratis ke GitHub Pages (`nurjiha356`)
-1. Buat repository baru di [github.com/nurjiha356](https://github.com/nurjiha356) dengan nama **`portfolio-nurjiha`** (atau **`nurjiha356.github.io`** jika ingin URL utama tanpa subpath).
-2. Unggah/push seluruh isi folder ini ke branch `main`.
-3. Buka **Settings → Pages → Build and deployment**, pilih **Source: Deploy from a branch**, pilih branch **`main`** folder **`/(root)`**, lalu klik **Save**.
-4. Dalam ~1 menit, web akan live di:
-   - `https://nurjiha356.github.io/portfolio-nurjiha/` (atau `https://nurjiha356.github.io/`).
+## About Me
+Undergraduate student in Mechatronics & Artificial Intelligence (MKB) at Universitas Pendidikan Indonesia (UPI) Purwakarta, focusing on the AI specialization track (GPA 3.61). Interested in AI, Computer Vision, Data Analysis, and IoT internship opportunities.
+
+## Core Tools & Tech Stack
+- **Data & AI:** Python, Pandas, NumPy, Scikit-learn, OpenCV, Matplotlib, SQL, MATLAB
+- **Software & Game Dev:** Java, Apache NetBeans, Tiled Map Editor, Cursor IDE
+- **Hardware, IoT & CAD:** Wokwi, Tinkercad, FluidSIM, Autodesk Fusion 360, AutoCAD, SketchUp
+
+## Highlighted Projects
+- **Stereo Camera Calibration Pipeline** — Python & OpenCV calibration workflow in Google Colab.
+- **IoT Fire-Detection Prototype** — Simulated fire-detection system with MQTT messaging in Wokwi.
+- **Smart Farming System** — Soil moisture monitoring prototype for chili plants with alert notifications.
+- **3D Fire-Fighting Line-Follower Robot Chassis** — Mechanical assembly designed in Autodesk Fusion 360.
+- **Petualangan Hijau** — 2D educational adventure game built in Java (Apache NetBeans) and Tiled Map Editor.
